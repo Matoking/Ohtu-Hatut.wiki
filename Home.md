@@ -1,5 +1,7 @@
 Welcome to the Ohtu-Hatut wiki!
 
+http://web-palvelinohjelmointi.github.io/s2015-wepa.html
+
 
 1. Sprint:
 
