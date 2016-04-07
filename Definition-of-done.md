@@ -1,0 +1,7 @@
+**DRAFT**
+
+Definition of Done:
+
+- Feature (eg. a controller method) can be deployed and used by the user in a staging/production environment (eg. Heroku)
+- Feature has at least one unit test that passes. Ideally more tests are developed depending on the scope of the feature.
+- Code for the feature is sufficiently well-coded: passes Checkstyle check
