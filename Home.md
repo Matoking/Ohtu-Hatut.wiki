@@ -17,7 +17,7 @@
   * Create an html page to add references
   * Write tests for the controller and the objects
 
-* As a user I want to view my reference lists so that I can view any references I have
+* As a user I want to view my reference list so that I can view any references I have
   * Create a controller
   * Create an html page to view the references in a reference list
   * Write tests for the controller
