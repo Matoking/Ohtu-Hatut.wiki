@@ -23,7 +23,7 @@
   * Write tests for the controller
 
 **ToDo:**
-* Definition of done
+* ~~Definition of done~~
 * ~~Tasks~~
-* Acceptance tests
+* ~~Acceptance tests~~
 * Burndown
