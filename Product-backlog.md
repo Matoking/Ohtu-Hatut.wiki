@@ -1,4 +1,4 @@
-Here's the product backlog. For more information about **the current sprint** see home page of this wiki.
+Here's the product backlog. For more information about **the current sprint** see "1. Sprint" page of this wiki.
 
 > #### 1. Sprint
 > * As a user I want to add reference lists so that I can manage my references
