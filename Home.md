@@ -1,6 +1,6 @@
-### Welcome to the Ohtu-Hatut wiki!
+## Welcome to the Ohtu-Hatut wiki!
 
-1. Sprint:
+#### User stories and tasks of the 1. Sprint:
 
 * As a user I want to add reference lists so that I can manage my references
   * Create controller
