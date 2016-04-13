@@ -12,6 +12,8 @@ Here's the product backlog. For more information about **the current sprint** se
  * As a user I want to export all references in Bibtext to use in my latex document
  * As a user I want to be able to add Inproceedings references
 
+ * As a user I want to add optional fields to references
+
  * As a user I want to edit an existing reference to keep it up-to-date
  * As a user I want to be able to delete an existing reference so that I can remove duplicates and unnecessary references
  * As a guest I want to register so that I can login
