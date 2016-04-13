@@ -26,4 +26,4 @@
 * ~~Definition of done~~
 * ~~Tasks~~
 * ~~Acceptance tests~~
-* Burndown
+* ~~Burndown~~
