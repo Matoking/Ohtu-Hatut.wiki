@@ -1,15 +1,22 @@
-Here's the unorganized product backlog. For the current sprint see home page of this wiki.
+Here's the product backlog. For more information about **the current sprint** see home page of this wiki.
 
+#### 1. Sprint
 * As a user I want to add reference lists so that I can manage my references
-* As a user I want to view my reference list so that I can view the references I have
 * As a user I want to add a reference to a reference list so that I can have reference lists with multiple references
-* As a user I want to export all references in Bibtext to use in my latex document
+* As a user I want to view my reference list so that I can view the references I have
+
+#### View, search, edit and delete
+* As a user I want to view my reference lists so that I can view the reference lists I have
+* As a user I want to delete reference lists so that I won't have unnecessary lists
 * As a user I want to search for references so I can see if one already exists
-* As a user I want to be able to delete an existing reference so that I can remove duplicates and unnecessary references
 * As a user I want to edit an existing reference to keep it up-to-date
+* As a user I want to be able to delete an existing reference so that I can remove duplicates and unnecessary references
+
+#### Export and ACM
+* As a user I want to export all references in Bibtext to use in my latex document
+* As a user I want to give a link to ACM so that I can easily get the reference info
+
+#### Registering, login and logout
 * As a guest I want to register so that I can login
 * As a registered guest I want to login so that I can use the service
-* As a user I want to delete reference lists so that I won't have unnecessary lists
 * As a user I want to logout so that I'm not logged in all the time
-* As a user I want to view my reference lists so that I can view the reference lists I have
-* As a user I want to give a link to ACM so that I can easily get the reference info
