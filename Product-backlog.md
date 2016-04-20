@@ -7,7 +7,7 @@ Here's the product backlog. For more information about **the current sprint** se
 > * As a user I want to be able to add references the of 'inproceedings'
 
 > extra:
-> *  * As a user I want to add optional fields to references
+> * As a user I want to add optional fields to references
 
 ---------------
 
