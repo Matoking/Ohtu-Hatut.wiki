@@ -16,11 +16,12 @@ Here's the product backlog. For more information about **the current sprint** se
 > * As a user I want to add a reference to a reference list so that I can have reference lists with multiple references
 > * As a user I want to view my reference list so that I can view the references I have
 
+To do in 3rd sprint:
+ * As a user I want to be able to look at an existing reference's info on its page
+ * As a user I want to edit an existing reference to keep it up-to-date
 
 ### Prioritized roughly (will change)
 
- * As a user I want to be able to look at an existing reference's info on its page
- * As a user I want to edit an existing reference to keep it up-to-date
  * As a user I want to be able to delete an existing reference so that I can remove duplicates and unnecessary references
  * As a guest I want to register so that I can login
  * As a registered guest I want to login so that I can use the service
