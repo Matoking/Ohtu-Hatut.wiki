@@ -21,6 +21,7 @@ To do in 3rd sprint:
  * As a user I want to edit an existing reference to keep it up-to-date
  * I want the page to remember the previous information on references when there are updates
  * As a user I want to be able to delete an existing reference so that I can remove duplicates and unnecessary references
+ * As a user I want to be able to add references with the letters 'ä' and 'ö' properly for the bibtex to show them correctly
 
 ### Prioritized roughly (will change)
 
