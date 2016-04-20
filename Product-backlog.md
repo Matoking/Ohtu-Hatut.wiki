@@ -19,6 +19,7 @@ Here's the product backlog. For more information about **the current sprint** se
 To do in 3rd sprint:
  * As a user I want to be able to look at an existing reference's info on its page
  * As a user I want to edit an existing reference to keep it up-to-date
+ * I want the page to remember the previous information on references when there are updates
 
 ### Prioritized roughly (will change)
 
