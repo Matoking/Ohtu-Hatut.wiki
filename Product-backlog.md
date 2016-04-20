@@ -20,10 +20,10 @@ To do in 3rd sprint:
  * As a user I want to be able to look at an existing reference's info on its page
  * As a user I want to edit an existing reference to keep it up-to-date
  * I want the page to remember the previous information on references when there are updates
+ * As a user I want to be able to delete an existing reference so that I can remove duplicates and unnecessary references
 
 ### Prioritized roughly (will change)
 
- * As a user I want to be able to delete an existing reference so that I can remove duplicates and unnecessary references
  * As a guest I want to register so that I can login
  * As a registered guest I want to login so that I can use the service
  * As a user I want to logout so that I'm not logged in all the time
