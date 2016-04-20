@@ -19,6 +19,7 @@ Here's the product backlog. For more information about **the current sprint** se
 
 ### Prioritized roughly (will change)
 
+ * As a user I want to be able to look at an existing reference's info on its page
  * As a user I want to edit an existing reference to keep it up-to-date
  * As a user I want to be able to delete an existing reference so that I can remove duplicates and unnecessary references
  * As a guest I want to register so that I can login
