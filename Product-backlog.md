@@ -2,7 +2,8 @@ Here's the product backlog. For more information about **the current sprint** se
 
 > #### 4th sprint:
 > * As a user I want to be able to add references with the letters 'ä', 'ö' and 'å' properly for the bibtex to show them correctly
-> * I want keys to be unique
+> * As a user I want keys to be unique
+> * As a user I want to be able to search for references in the page of the references so I can find a reference easily by keywords
 
 ---------------
 
