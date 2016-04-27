@@ -1,5 +1,10 @@
 Here's the product backlog. For more information about **the current sprint** see "3. Sprint" page of this wiki.
 
+> #### 4th sprint:
+> * As a user I want to be able to add references with the letters 'ä', 'ö' and 'å' properly for the bibtex to show them correctly
+
+---------------
+
 > #### 3rd sprint:
 > * As a user I want to be able to look at an existing reference's info on its page
 > * As a user I want to edit an existing reference to keep it up-to-date
