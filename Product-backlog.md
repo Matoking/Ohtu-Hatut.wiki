@@ -2,9 +2,9 @@ Here's the product backlog. For more information about **the current sprint** se
 
 > #### 4th sprint:
 > * As a user I want to be able to add references with the letters 'ä', 'ö' and 'å' properly for the bibtex to show them correctly
-> * As a user I want keys to be unique
-> * As a user I want to be able to search for references in the page of the references so I can find a reference easily by keywords
-> * As a user I want to be able to edit reference lists (rename) and remove them so I can keep them up-to-date
+> * As a user I want keys to be unique so that I don't need to remember what keys I have put in previously
+> * As a user I want to be able to search for references in the page of the references so I can find a reference easily if there are many of them
+> * As a user I want to be able to edit (rename) reference lists and remove them so I can keep them up-to-date
 
 ---------------
 
@@ -35,9 +35,7 @@ Here's the product backlog. For more information about **the current sprint** se
 
 ### Prioritized roughly (will change)
 
- * As a user I want to delete reference lists so that I won't have unnecessary lists
  * As a guest I want to register so that I can login
  * As a registered guest I want to login so that I can use the service
  * As a user I want to logout so that I'm not logged in all the time
- * As a user I want to search for references so I can see if one already exists
  * As a user I want to give a link to ACM so that I can easily get the reference info
