@@ -1,0 +1,36 @@
+#### User stories, tasks and acceptance tests of the fourth Sprint:
+
+ * **As a user I want to be able to add references with the letters 'ä', 'ö' and 'å' properly for the bibtex to show them correctly**
+  * Investigate whether JBibTeX supports this or edit reference export service to support this (eg. with a simple replace(?) )
+
+ Tests:
+  * Formatted BibTeX file contains correctly formatted letters
+
+ * **As a user I want the reference keys to be unique so that I don't need to remember what keys I have put in previously**
+  * Force the key to be unique (for example add `@Column(unique = true annotation` to the attribute)
+  * Add a check for the uniqueness of the key in the controller method handling the creation of a reference
+  * Return an error message showing the key is not unique if user is trying to put in a key that has already been used 
+
+ Tests:
+  * User sees the error message if they try to give a key that has already been used
+  * A new reference with a key that has already been used, does not get saved into the database
+
+ * **As a user I want to be able to search for references in the page of the references so I can find a reference easily if there are many of them**
+  * Either add browser side functionality for searching the references
+  * ..Or: Add a button to the view and create server side functionality to search for references
+
+ Tests:
+  * User finds the appropriate references when searcing by their attributes
+
+*  **As a user I want to be able to edit (rename) reference lists and delete them so I can keep them up-to-date**
+  * Add edit view for the reference list
+  * Add controller method for the list controller for the editing function
+  * Add delete button to the reference list view
+  * Add controller method for the list controller for the deleting function
+
+ Tests:
+  * Editing a reference list saves the edited list with the new values
+  * Deleting a list removes the list
+  * Deleting a list does not delete any references the list has
+  * After deleting a list users can not see the list's name in the page of the reference lists
+  * After editing a list users can see the new name on the page of the reference lists
