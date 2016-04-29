@@ -24,9 +24,10 @@
 
 *  **As a user I want to be able to edit (rename) reference lists and delete them so I can keep them up-to-date**
   * Add edit view for the reference list
-  * Add controller method for the list controller for the editing function
+  * Add controller method for GET request for the list controller for the editing function
+  * Add controller method for POST request for the list controller for editing
   * Add delete button to the reference list view
-  * Add controller method for the list controller for the deleting function
+  * Add controller method for DELETE request for the list controller
 
  Tests:
   * Editing a reference list saves the edited list with the new values
