@@ -7,14 +7,14 @@
   * Formatted BibTeX file contains correctly formatted letters
 
  * **As a user I want the reference keys to be unique so that I don't need to remember what keys I have put in previously**
-  * Force the key to be unique (for example add `@Column(unique = true annotation` to the attribute)
-  * Add a check for the uniqueness of the key in the controller method handling the creation of a reference
-  * Add a check for the uniqueness of the key in the controller method handling the editing of a reference
-  * Return an error message showing the key is not unique if user is trying to put in a key that has already been used 
+  * ~~Force the key to be unique (for example add `@Column(unique = true annotation` to the attribute)~~ 
+  * ~~Add a check for the uniqueness of the key in the controller method handling the creation of a reference~~ 
+  * ~~Add a check for the uniqueness of the key in the controller method handling the editing of a reference~~ 
+  * ~~Return an error message showing the key is not unique if user is trying to put in a key that has already been used~~ 
 
  Tests:
-  * User sees the error message if they try to give a key that has already been used
-  * A new reference with a key that has already been used, does not get saved into the database
+  * ~~User sees the error message if they try to give a key that has already been used~~ 
+  * ~~A new reference with a key that has already been used, does not get saved into the database~~ 
   * An edited reference with a key that is in use on another reference, does not get saved into the database
 
  * **As a user I want to be able to search for references in the page of the references so I can find a reference easily if there are many of them**
