@@ -18,8 +18,15 @@
   * An edited reference with a key that is in use on another reference, does not get saved into the database
 
  * **As a user I want to be able to search for references in the page of the references so I can find a reference easily if there are many of them**
-  * Either add browser side functionality for searching the references
-  * ..Or: Add a button to the view and create server side functionality to search for references
+  * **Either** add browser side functionality for searching the references
+    * Implement RESTful API for references
+    * Get the references as JSON on the page of the references
+    * Implement the functionality to search them by their fields and show the results
+  * ..**Or**: Add a button to the view and create server side functionality to search for references
+    * Add textfield and button to view
+    * Add a controller method for search
+    * Add functionality to search references by their fields and return them in the controller method
+    * Show the results in the view
 
  Tests:
   * User finds the appropriate references when searcing by their attributes
