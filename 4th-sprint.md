@@ -1,12 +1,12 @@
 #### User stories, tasks and acceptance tests of the fourth Sprint:
 
- * **As a user I want to be able to add references with the letters 'ä', 'ö' and 'å' properly for the bibtex to show them correctly**
-  * Investigate whether JBibTeX supports this or edit reference export service to support this (eg. with a simple replace(?) )
+ * ![Done](http://goo.gl/SvgE1H) **As a user I want to be able to add references with the letters 'ä', 'ö' and 'å' properly for the bibtex to show them correctly**
+  * ~~Investigate whether JBibTeX supports this or edit reference export service to support this (eg. with a simple replace(?) )~~
 
  Tests:
-  * Formatted BibTeX file contains correctly formatted letters
+  * ~~Formatted BibTeX file contains correctly formatted letters~~
 
- * **As a user I want the reference keys to be unique so that I don't need to remember what keys I have put in previously**
+ * ![Done](http://goo.gl/SvgE1H) **As a user I want the reference keys to be unique so that I don't need to remember what keys I have put in previously**
   * ~~Force the key to be unique (for example add `@Column(unique = true annotation` to the attribute)~~ 
   * ~~Add a check for the uniqueness of the key in the controller method handling the creation of a reference~~ 
   * ~~Add a check for the uniqueness of the key in the controller method handling the editing of a reference~~ 
@@ -15,9 +15,9 @@
  Tests:
   * ~~User sees the error message if they try to give a key that has already been used~~ 
   * ~~A new reference with a key that has already been used, does not get saved into the database~~ 
-  * An edited reference with a key that is in use on another reference, does not get saved into the database
+  * ~~An edited reference with a key that is in use on another reference, does not get saved into the database~~
 
- * **As a user I want to be able to search for references in the page of the references so I can find a reference easily if there are many of them**
+ * ![Done](http://goo.gl/SvgE1H) **As a user I want to be able to search for references in the page of the references so I can find a reference easily if there are many of them**
   * **Either** add browser side functionality for searching the references
     * Implement RESTful API for references
     * Get the references as JSON on the page of the references
