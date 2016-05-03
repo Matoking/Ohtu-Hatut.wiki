@@ -38,9 +38,9 @@
   * ~~Add controller method for DELETE request for the list controller~~
 
  Tests:
-  * Editing a reference list saves the edited list with the new values
+  * ~~Editing a reference list saves the edited list with the new values~
   * ~~Deleting a list removes the list~~
   * ~~Deleting a list does not delete any references the list has~
-  * After deleting a list users can not see the list's name in the page of the reference lists
-  * After editing a list users can see the new name on the page of the reference lists
-  * After editing a list users can see the new name at the list's page
+  * ~~After deleting a list users can not see the list's name in the page of the reference lists~~
+  * ~~After editing a list users can see the new name on the page of the reference lists~~
+  * ~~After editing a list users can see the new name at the list's page~~
