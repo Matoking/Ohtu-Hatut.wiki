@@ -32,7 +32,7 @@
   * User finds the appropriate references when searcing by their attributes
 
 *  **As a user I want to be able to edit (rename) reference lists and delete them so I can keep them up-to-date**
-  * ~~Add edit view for the reference list~
+  * ~~Add edit view for the reference list~~
   * ~~Add controller method for POST request for the list controller for editing~~
   * ~~Add delete button to the reference list view~~
   * ~~Add controller method for DELETE request for the list controller~~
