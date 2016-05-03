@@ -31,16 +31,16 @@
  Tests:
   * User finds the appropriate references when searcing by their attributes
 
-*  **As a user I want to be able to edit (rename) reference lists and delete them so I can keep them up-to-date**
+* ![Done](http://goo.gl/SvgE1H) **As a user I want to be able to edit (rename) reference lists and delete them so I can keep them up-to-date**
   * ~~Add edit view for the reference list~~
   * ~~Add controller method for POST request for the list controller for editing~~
   * ~~Add delete button to the reference list view~~
   * ~~Add controller method for DELETE request for the list controller~~
 
  Tests:
-  * ~~Editing a reference list saves the edited list with the new values~
+  * ~~Editing a reference list saves the edited list with the new values~~
   * ~~Deleting a list removes the list~~
-  * ~~Deleting a list does not delete any references the list has~
+  * ~~Deleting a list does not delete any references the list has~~
   * ~~After deleting a list users can not see the list's name in the page of the reference lists~~
   * ~~After editing a list users can see the new name on the page of the reference lists~~
   * ~~After editing a list users can see the new name at the list's page~~
