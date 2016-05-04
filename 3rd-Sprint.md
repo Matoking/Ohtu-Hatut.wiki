@@ -31,10 +31,10 @@
   * ~~User can create and then delete a reference~~
   * ~~User can't delete a reference that has already been deleted~~
 
-* **As a user I want to be able to add references with the letters 'ä', 'ö' and 'å' and have BibTeX file show them correctly.**
+* ![Done](http://goo.gl/SvgE1H) **As a user I want to be able to add references with the letters 'ä', 'ö' and 'å' and have BibTeX file show them correctly.**
   * Investigate whether JBibTeX supports this or edit reference export service to support this (eg. with a simple replace(?) )
 
- Tests:
+ ![Done](http://goo.gl/SvgE1H) Tests:
   * Formatted BibTeX file contains correctly formatted letters
 
 
