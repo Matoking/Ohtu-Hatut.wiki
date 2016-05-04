@@ -44,3 +44,6 @@
   * ~~After deleting a list users can not see the list's name in the page of the reference lists~~
   * ~~After editing a list users can see the new name on the page of the reference lists~~
   * ~~After editing a list users can see the new name at the list's page~~
+
+**Burndown:**
+ * [here](https://github.com/Matoking/Ohtu-Hatut/blob/master/documentation/burndown-sprint-4.pdf)
