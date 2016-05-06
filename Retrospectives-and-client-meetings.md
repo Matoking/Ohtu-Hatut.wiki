@@ -1,3 +1,9 @@
+#### Team members
+- Tuomo Oila
+- Janne Pulkkinen
+- Iina Lumme
+- Pyry Mäkinen
+- Noora-Sofia Kansikas
 
 #### Client meeting #1
 
@@ -95,7 +101,6 @@ What could've been done better
 
 What we learned
 - Working on a product in a team. Lectures about Scrum and course tasks about Git both helped with this.
-- 
 
 What we would've wanted to learn
 
