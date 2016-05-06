@@ -81,9 +81,21 @@ At this point the stuff left in our product backlog was mostly things related to
 #### Project successes and shortcomings
 
 What went well
-- Despite inexperience with the framework, we managed to create a working application during the first week and consistently improve it until the end.
+- Despite most of the team being inexperienced with Spring Boot, we managed to create a working application during the first week and consistently improve it until the end.
 - Good communication with team members. Apart from one case, there were no conflicts with two team members starting to work on the same feature at the same time.
+- Very good test coverage. Every feature was bundled with unit tests before being pushed into production, making later refactoring very easy to test confidently.
 
 What could've been done better
-- Spring Boot framework had issues with tests not running transactionally out-of-the-box. easyB tests required a hack to work with the test suite and Travis. Making both of these work took a lot of trial and error to implement and ended up wasting a lot of time better spent working on the actual application.
+- Spring Boot framework had issues with tests not running transactionally out-of-the-box and easyB tests requiring a hack to work with the test suite and Travis. Making both of these work took a lot of trial and error to implement and ended up wasting a lot of time better spent working on the actual application.
 - Although Discord chat worked most of the time, at one time two team members started working on the same task because the first team member didn't notice a message on the chat. Using something like Trello could have been a better choice.
+
+----------------------------
+
+#### Course feedback
+
+What we learned
+- 
+
+What we would've wanted to learn
+
+What felt pointless
