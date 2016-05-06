@@ -100,7 +100,7 @@ What could've been done better
 #### Course feedback
 
 What we learned
-- Working on a product in a team. Lectures about Scrum and course tasks about Git both helped with this.
+- Working on a software project in a team. Lectures about Scrum and course tasks about Git both helped with this.
 
 What we would've wanted to learn
 
