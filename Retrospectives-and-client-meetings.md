@@ -86,7 +86,7 @@ What went well
 - Very good test coverage. Every feature was bundled with unit tests before being pushed into production, making later refactoring very easy to test confidently.
 
 What could've been done better
-- Spring Boot framework had issues with tests not running transactionally out-of-the-box and easyB tests requiring a hack to work with the test suite and Travis. Making both of these work took a lot of trial and error to implement and ended up wasting a lot of time better spent working on the actual application.
+- Spring Boot framework had issues with tests not running transactionally out-of-the-box and easyB tests requiring a hack to work with the test suite and Travis. Making both of these work took a lot of trial and error to implement and ended up wasting a lot of time better spent working on the actual application. Doing more research before choosing a web framework could have probably avoided this issue.
 - Although Discord chat worked most of the time, at one time two team members started working on the same task because the first team member didn't notice a message on the chat. Using something like Trello could have been a better choice.
 
 ----------------------------
@@ -94,6 +94,7 @@ What could've been done better
 #### Course feedback
 
 What we learned
+- Working on a product in a team. Lectures about Scrum and course tasks about Git both helped with this.
 - 
 
 What we would've wanted to learn
