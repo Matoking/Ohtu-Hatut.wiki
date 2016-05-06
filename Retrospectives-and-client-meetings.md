@@ -75,3 +75,15 @@ This was to be our last client meeting, with one more sprint to remain. The last
 The client was very happy about how we had managed to do almost every story assigned over the various sprints so far. For this client meeting we missed one single story, but otherwise we got everything done, with pretty much everything also extensively tested.
 
 At this point the stuff left in our product backlog was mostly things related to registering and being able to log in and out. We discussed this with the client and we agreed that maybe it's best to not do that, as it might take some time to fix up everything (for example, tying lists and references to users so they don't get deleted if one person removes them, etc etc). It's not that big a job really (though certainly a bit bigger than in Rails for example), but for this starting week we also had to reserve some time for possible pull requests (related to another assignment in the course), so we thought that it's better to do something else. So with the client we had an idea to make searching of the references possible. We also had a couple of smaller features to do still – setting the reference Bibtex key to be unique and making reference lists editable and removable.
+
+----------------------------
+
+#### Project successes and shortcomings
+
+What went well
+- Despite inexperience with the framework, we managed to create a working application during the first week and consistently improve it until the end.
+- Good communication with team members. Apart from one case, there were no conflicts with two team members starting to work on the same feature at the same time.
+
+What could've been done better
+- Spring Boot framework had issues with tests not running transactionally out-of-the-box. easyB tests required a hack to work with the test suite and Travis. Making both of these work took a lot of trial and error to implement and ended up wasting a lot of time better spent working on the actual application.
+- Although Discord chat worked most of the time, at one time two team members started working on the same task because the first team member didn't notice a message on the chat. Using something like Trello could have been a better choice.
