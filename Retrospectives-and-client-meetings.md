@@ -83,6 +83,13 @@ The client was very happy about how we had managed to do almost every story assi
 At this point the stuff left in our product backlog was mostly things related to registering and being able to log in and out. We discussed this with the client and we agreed that maybe it's best to not do that, as it might take some time to fix up everything (for example, tying lists and references to users so they don't get deleted if one person removes them, etc etc). It's not that big a job really (though certainly a bit bigger than in Rails for example), but for this starting week we also had to reserve some time for possible pull requests (related to another assignment in the course), so we thought that it's better to do something else. So with the client we had an idea to make searching of the references possible. We also had a couple of smaller features to do still – setting the reference Bibtex key to be unique and making reference lists editable and removable.
 
 ----------------------------
+#### The last sprint
+
+We didn't really have a proper retrospective for the last sprint since we were busy preparing for the final demo, but anyway, we got everything done again. Well, apart from tests for the javascript functions (searching references at the references page and on the reference list page on the selection dropdown), but those were tested manually quite extensively. 
+
+Regarding the story about being able to search for the references, we had a slight disagreement on what the client had meant. One person thought the idea was to make them searchable on a reference list's page to make it easier to add references to the list if there are a lot of references in the database, while another thought the idea was to make them searchable on the page of all the references to be able to look up if a given reference is already in the database. Well, we ended up doing both then. For the first one there was a jQuery plugin which made it really simple (makes the select element searchable), and for the second one we looped through the references with AngularJS and filtered the shown references by text input given by the user. Doing this broke some tests due to Selenium not understanding the Javascript by default, and there was unfortunately no time to fix that anymore so a couple of tests were commented out. They were tested manually to make sure the references page still worked properly. The search ability for the references being both on the references page and on a single reference list's page is pretty cool and works really nicely.
+
+----------------------------
 
 #### Project successes and shortcomings
 
@@ -91,10 +98,12 @@ What went well
 - Good communication with team members. Apart from one case, there were no conflicts with two team members starting to work on the same feature at the same time.
 - Very good test coverage. Every feature was bundled with unit tests before being pushed into production, making later refactoring very easy to test confidently.
 - Good code quality. Code was readable, well commented where needed, and pull requests and commits were named clearly. It was easy to start working on any feature even if there was no prior experience about that feature or its implementation.
+- Team work in general. Team members supported and encouraged each other, and team members stood up to do any things they saw were still missing when needed.
 
 What could've been done better
 - Spring Boot framework had issues with tests not running transactionally out-of-the-box and easyB tests requiring a hack to work with the test suite and Travis. Making both of these work took a lot of trial and error to implement and ended up wasting a lot of time better spent working on the actual application. Doing more research before choosing a web framework could have probably avoided this issue.
-- Although Discord chat worked most of the time, at one time two team members started working on the same task because the first team member didn't notice a message on the chat. Using something like Trello could have been a better choice.
+- Although the combination of having the user stories in the project's wiki in Github and then telling on Discord chat what you are starting to do worked most of the time, at one time two team members started working on the same task because the first team member didn't notice a message on the chat. Using something like Trello could have been a good choice instead of the Github wiki, so you could easily see what tasks and stories have been started.
+- Having at least a little bit of programming together in the same space might've been good. Working remotely worked mostly really well, but some pair programming might've good especially for the one person who was mostly unfamiliar with Web server programming from before. Speaking of that, maybe there could've been just slightly more discussion at the start whether or not it's a fair choice to go with a Web app, though overall it still was probably a good choice (considering the client's original vision of having the app work anywhere, and this being an excellent opportunity to get more practice in Web techniques).
 
 ----------------------------
 
@@ -107,4 +116,4 @@ What we would've wanted to learn
 - N/A
 
 What felt pointless
-- N/A
+- EasyB tests. They did give a nice report about the stories, but that didn't feel important enough to justify the longer time to write them (due to debugging being a lot harder and IDE support in general not being as good as to normal Selenium tests) and the time spent to get them working properly. For the purpose of learning the concept of story acceptance tests, it might've been enough to have some of them for the first week done and just leave it at that.
