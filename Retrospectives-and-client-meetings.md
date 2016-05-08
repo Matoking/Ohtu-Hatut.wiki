@@ -111,6 +111,8 @@ What could've been done better
 
 What we learned
 - Working on a software project in a team. Lectures about Scrum and course tasks about Git both helped with this.
+- Reading and understanding code written by somebody else than yourself.
+- Importance of refactoring often
 
 What we would've wanted to learn
 - N/A
