@@ -98,7 +98,7 @@ What went well
 - Good communication with team members. Apart from one case, there were no conflicts with two team members starting to work on the same feature at the same time.
 - Very good test coverage. Every feature was bundled with unit tests before being pushed into production, making later refactoring very easy to test confidently.
 - Good code quality. Code was readable, well commented where needed, and pull requests and commits were named clearly. It was easy to start working on any feature even if there was no prior experience about that feature or its implementation.
-- Team work in general. Team members supported and encouraged each other, and team members stood up to do any things they saw were still missing when needed.
+- Team spirit and team work in general. Team members supported and encouraged each other, and team members stepped up to do any things they saw were still missing when needed.
 
 What could've been done better
 - Spring Boot framework had issues with tests not running transactionally out-of-the-box and easyB tests requiring a hack to work with the test suite and Travis. Making both of these work took a lot of trial and error to implement and ended up wasting a lot of time better spent working on the actual application. Doing more research before choosing a web framework could have probably avoided this issue.
@@ -115,7 +115,7 @@ What we learned
 - Importance of refactoring often
 
 What we would've wanted to learn
-- N/A
+- We felt that the mini project was very good at teaching various concepts of agile software development, and that felt plenty enough, so we don't have really anything to say here.
 
 What felt pointless
 - EasyB tests. They did give a nice report about the stories, but that didn't feel important enough to justify the longer time to write them (due to debugging being a lot harder and IDE support in general not being as good as to normal Selenium tests) and the time spent to get them working properly. For the purpose of learning the concept of story acceptance tests, it might've been enough to have some of them for the first week done and just leave it at that.
